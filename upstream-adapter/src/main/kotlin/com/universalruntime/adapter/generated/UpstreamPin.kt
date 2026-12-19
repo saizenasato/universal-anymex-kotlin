@@ -9,14 +9,14 @@ import com.universalruntime.adapter.UpstreamArtifact
  */
 object UpstreamPin {
     val ARTIFACT: UpstreamArtifact = UpstreamArtifact(
-        tag = "v2.7.8",
+        tag = "v2.7.9",
         assetName = "anymex_runtime_host.apk",
-        downloadUrl = "https://github.com/RyanYuuki/AnymeXExtensionRuntimeBridge/releases/download/v2.7.8/anymex_runtime_host.apk",
-        sha256 = "4ae08e03f2b01d1a547e78681b29d64f244cd3bda5ad5c3a78be42f38713dace",
-        sizeBytes = 15620653L,
+        downloadUrl = "https://github.com/RyanYuuki/AnymeXExtensionRuntimeBridge/releases/download/v2.7.9/anymex_runtime_host.apk",
+        sha256 = "b581c44b13d08ac41bed7996937caeda29b7627d804a2447ef7eb24fddc2a51d",
+        sizeBytes = 15637037L,
     )
 
-    const val SYNCED_AT: String = "2026-12-01T22:06:52Z"
+    const val SYNCED_AT: String = "2026-12-19T09:46:39Z"
 
-    const val CONTRACT_SHA256: String = "a8e5905b429a5bc570521e391938a7ff558b32e120168213aac6c8172056fad4"
+    const val CONTRACT_SHA256: String = "a9bf2f4020f413e5433a2f00bae6ff9b6568123729d0907ca948214723304901"
 }

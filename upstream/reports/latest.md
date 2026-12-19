@@ -1,53 +1,48 @@
 # Upstream sync report
 
-- Generated: `2026-12-01T22:06:52Z`
+- Generated: `2026-12-19T09:46:39Z`
 - Repository: https://github.com/RyanYuuki/AnymeXExtensionRuntimeBridge
-- Pinned version before this run: `v2.7.7`
-- Upstream release: `v2.7.8` (2026-11-29T19:11:56Z)
-- Decision: **adopted v2.7.8**
+- Pinned version before this run: `v2.7.8`
+- Upstream release: `v2.7.9` (2026-12-12T13:05:41Z)
+- Decision: **adopted v2.7.9**
 
 ## Artifact
 
 | Field | Value |
 |---|---|
 | Asset | `anymex_runtime_host.apk` |
-| Size | 15620653 bytes |
-| SHA-256 | `4ae08e03f2b01d1a547e78681b29d64f244cd3bda5ad5c3a78be42f38713dace` |
-| Upstream digest (GitHub) | `sha256:4ae08e03f2b01d1a547e78681b29d64f244cd3bda5ad5c3a78be42f38713dace` |
-| DEX files / classes | 3 / 18862 |
+| Size | 15637037 bytes |
+| SHA-256 | `b581c44b13d08ac41bed7996937caeda29b7627d804a2447ef7eb24fddc2a51d` |
+| Upstream digest (GitHub) | `sha256:b581c44b13d08ac41bed7996937caeda29b7627d804a2447ef7eb24fddc2a51d` |
+| DEX files / classes | 3 / 18867 |
 | Host public methods | 49 |
 | Logger methods | 2 |
 
 ## Compatibility
 
 - Severity: **COMPATIBLE**
-- Summary: Compatible API change (3 added)
-
-### Added upstream methods
-- `setDns(Ljava/lang/String;)Z`
-- `setDns(Ljava/lang/String;Ljava/lang/String;)Z`
-- `setDns(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Z`
+- Summary: No API change
 
 ## Recent upstream commits
 
+- `f6bc2cd2` fix(bridge): apply PR #32 JS params, fix cache decode, and add manager toggles (2026-12-14T08:54:16Z)
+- `502f3499` feat(seanime): add partial Seanime JS extension support and use MClient in FetchBridge (2026-12-14T08:54:15Z)
+- `c793d4fc` feat(aidoku): add Aidoku Wasm manga extension support via wasd (2026-12-14T08:54:14Z)
+- `e0649302` feat(shosetsu): add Shosetsu Lua novel extension support and runtime hooks (2026-12-14T08:54:13Z)
+- `8e875524` feat(tsundoku): add Tsundoku novel support and remove copied IReader scaffolding (2026-12-14T08:54:12Z)
+- `745c3199` feat(runtime-bridges): add DNS, HttpServer rewrite, CloudStream shims, and ABI/JAR fixes (2026-12-14T06:33:28Z)
+- `af0ccae9` perf(bridge): offload cache JSON to isolate, add repo cooldown, cache installed sources, and centralize schemes (2026-12-14T06:23:32Z)
+- `c97e0cc5` fix: fixed ios related errors and hold off on the novel sources (2026-12-05T20:14:50Z)
 - `42d58225` . (2026-11-30T19:33:48Z)
 - `4194ada2` version update (2026-11-29T19:11:25Z)
-- `fd09c306` feat: Add channel-aware runtime releases (2026-11-29T19:01:05Z)
-- `11dc5809` fix: fixed windows update issue (2026-11-29T18:28:14Z)
-- `41f055c5` fix: fixed crash on 32 bit devices (2026-11-29T18:27:48Z)
-- `e4e8e48b` Merge branch 'main' of https://github.com/RyanYuuki/AnymeXExtensionRuntimeBridge (2026-11-29T06:32:35Z)
-- `befb72d3` feat: dns support on bridge (2026-11-29T06:32:33Z)
-- `c77dcd35` Merge pull request #30 from Shebyyy/main (2026-11-27T18:59:11Z)
-- `40ce7c9c` git: notify workflow (2026-11-27T02:39:37Z)
-- `56985893` feat: salman bappi method for stream flow (2026-11-23T11:01:58Z)
 
 
 ## What was changed
 
-- `upstream/upstream.lock.json` updated to `v2.7.8`
+- `upstream/upstream.lock.json` updated to `v2.7.9`
 - `upstream/contract.json` regenerated from the new APK
 - `upstream-adapter/.../generated/UpstreamPin.kt` regenerated
-- Previous lock/contract/pin copied to `upstream/rollback/v2.7.7/`
+- Previous lock/contract/pin copied to `upstream/rollback/v2.7.8/`
 
 ## Required follow-up
 
