@@ -1,10 +1,10 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-01T22:06:52Z",
+    "generatedAt": "2026-12-26T10:46:21Z",
     "upstream": {
-        "tag": "v2.7.8",
-        "assetSha256": "4ae08e03f2b01d1a547e78681b29d64f244cd3bda5ad5c3a78be42f38713dace",
-        "publishedAt": "2026-11-29T19:11:56Z"
+        "tag": "v2.8.0",
+        "assetSha256": "5b674d7b02bc23f6e5cb353ab14f1aaa3b328b314654b51eefd3468c9d68d46f",
+        "publishedAt": "2026-12-19T19:30:41Z"
     },
     "hostClass": "com.anymex.runtimehost.RuntimeBridge",
     "loggerClass": "com.anymex.runtimehost.Logger",
@@ -15,6 +15,8 @@
         "aniyomiGetImageBytes(Landroid/content/Context;Ljava/lang/String;ZLjava/lang/String;)[B",
         "aniyomiGetLatestUpdates(Landroid/content/Context;Ljava/lang/String;ZI)Ljava/util/Map;",
         "aniyomiGetLatestUpdates(Landroid/content/Context;Ljava/lang/String;ZILjava/util/Map;)Ljava/util/Map;",
+        "aniyomiGetNovelPageText(Landroid/content/Context;Ljava/lang/String;Ljava/util/Map;)Ljava/lang/String;",
+        "aniyomiGetNovelPageText(Landroid/content/Context;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;)Ljava/lang/String;",
         "aniyomiGetPageList(Landroid/content/Context;Ljava/lang/String;ZLjava/util/Map;)Ljava/util/List;",
         "aniyomiGetPageList(Landroid/content/Context;Ljava/lang/String;ZLjava/util/Map;Ljava/util/Map;)Ljava/util/List;",
         "aniyomiGetPopular(Landroid/content/Context;Ljava/lang/String;ZI)Ljava/util/Map;",
@@ -24,6 +26,7 @@
         "aniyomiGetVideoList(Landroid/content/Context;Ljava/lang/String;ZLjava/util/Map;Ljava/util/Map;)Ljava/util/List;",
         "aniyomiGetVideoListStream(Landroid/content/Context;Ljava/lang/String;Ljava/util/Map;Lkotlin/jvm/functions/Function1;)V",
         "aniyomiGetVideoListStream(Landroid/content/Context;Ljava/lang/String;Ljava/util/Map;Lkotlin/jvm/functions/Function1;Ljava/util/Map;)V",
+        "aniyomiResolveUrl(Landroid/content/Context;Ljava/lang/String;ZLjava/lang/String;)Ljava/util/Map;",
         "aniyomiSavePreference(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)Z",
         "aniyomiSearch(Landroid/content/Context;Ljava/lang/String;ZLjava/lang/String;I)Ljava/util/Map;",
         "aniyomiSearch(Landroid/content/Context;Ljava/lang/String;ZLjava/lang/String;ILjava/util/List;)Ljava/util/Map;",
@@ -44,6 +47,8 @@
         "csUnloadPlugin(Ljava/lang/String;)Z",
         "getInstalledAnimeExtensions(Landroid/content/Context;Ljava/lang/String;)Ljava/util/List;",
         "getInstalledMangaExtensions(Landroid/content/Context;Ljava/lang/String;)Ljava/util/List;",
+        "getInstalledNovelExtensions(Landroid/content/Context;)Ljava/util/List;",
+        "getInstalledNovelExtensions(Landroid/content/Context;Ljava/lang/String;)Ljava/util/List;",
         "initialize(Landroid/content/Context;)V",
         "initialize(Landroid/content/Context;Ljava/util/Map;)V",
         "kotatsuGetDetail(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/util/Map;",
@@ -57,6 +62,13 @@
         "setDns(Ljava/lang/String;)Z",
         "setDns(Ljava/lang/String;Ljava/lang/String;)Z",
         "setDns(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Z",
+        "shosetsuGetDetail(Ljava/lang/String;Ljava/lang/String;)Ljava/util/Map;",
+        "shosetsuGetListing(Ljava/lang/String;II)Ljava/util/Map;",
+        "shosetsuGetPassage(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;",
+        "shosetsuLoadExtension(Ljava/lang/String;Ljava/lang/String;)Ljava/util/Map;",
+        "shosetsuLoadExtension(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/util/Map;",
+        "shosetsuSearch(Ljava/lang/String;Ljava/lang/String;I)Ljava/util/Map;",
+        "shosetsuUnloadExtension(Ljava/lang/String;)V",
         "shutdown()V"
     ],
     "loggerMethods": [
@@ -239,5 +251,5 @@
             "purpose": "Kotatsu page list"
         }
     ],
-    "sha256": "a8e5905b429a5bc570521e391938a7ff558b32e120168213aac6c8172056fad4"
+    "sha256": "4760e08247e18951f6d9950fde4906c31222b6192d2888b0a39d4489429283a1"
 }
