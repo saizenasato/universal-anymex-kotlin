@@ -2,6 +2,15 @@
     "schemaVersion": 1,
     "repository": "RyanYuuki/AnymeXExtensionRuntimeBridge",
     "release": {
+        "tag": "v2.8.0",
+        "name": "v2.8.0",
+        "publishedAt": "2026-12-19T19:30:41Z",
+        "assetName": "anymex_runtime_host.apk",
+        "downloadUrl": "https://github.com/RyanYuuki/AnymeXExtensionRuntimeBridge/releases/download/v2.8.0/anymex_runtime_host.apk",
+        "sizeBytes": 15981927,
+        "sha256": "5b674d7b02bc23f6e5cb353ab14f1aaa3b328b314654b51eefd3468c9d68d46f"
+    },
+    "previous": {
         "tag": "v2.7.8",
         "name": "v2.7.8",
         "publishedAt": "2026-11-29T19:11:56Z",
@@ -10,20 +19,11 @@
         "sizeBytes": 15620653,
         "sha256": "4ae08e03f2b01d1a547e78681b29d64f244cd3bda5ad5c3a78be42f38713dace"
     },
-    "previous": {
-        "tag": "v2.7.7",
-        "name": "v2.7.7",
-        "publishedAt": "2026-11-28T12:31:53Z",
-        "assetName": "anymex_runtime_host.apk",
-        "downloadUrl": "https://github.com/RyanYuuki/AnymeXExtensionRuntimeBridge/releases/download/v2.7.7/anymex_runtime_host.apk",
-        "sizeBytes": 15620653,
-        "sha256": "f999d75351b7dadc1a651aed074864185152a44efae88d31f33a4f44c8b5b0f9"
-    },
-    "syncedAt": "2026-12-01T22:06:52Z",
-    "contractSha256": "a8e5905b429a5bc570521e391938a7ff558b32e120168213aac6c8172056fad4",
+    "syncedAt": "2026-12-26T10:46:21Z",
+    "contractSha256": "4760e08247e18951f6d9950fde4906c31222b6192d2888b0a39d4489429283a1",
     "lastCommit": {
-        "sha": "42d58225ff082e422b261e2327aa60e47423d296",
-        "message": ".",
-        "date": "2026-11-30T19:33:48Z"
+        "sha": "b3df094335c4bd25284c58377d083ec177718afa",
+        "message": "fix(ios): auto-initialize bridge on demand when installing sources",
+        "date": "2026-12-26T06:03:59Z"
     }
 }
